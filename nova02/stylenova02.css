@@ -1,0 +1,92 @@
+#topo{
+    width: 5%;
+    height:100vh;
+    background-color: blueviolet;
+    
+    float :left;
+}
+
+.imagem_topo{
+    width: 80%;
+    margin: 10%;
+}
+
+#perfil{
+    width: 80%;
+    display: inline-block;
+    margin-top: auto;
+}
+.imagem_perfil{
+    width: 400px;
+    border-radius: 25%;
+    margin: 5% 0% 0% 30%;
+}
+
+#content{
+    width: 80%;
+    display: inline-block;
+}
+
+
+
+body{
+    font-family: Verdana, sans-serif;
+    background-color: rgb(236, 218, 252);
+    width: 100%;
+}
+
+#perfil p {
+    font-size: 2em ;
+    margin: 5% 0 0 38%;
+    position: absolute ;
+}
+
+#perfil .nome {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0 0 0 325px;
+    
+
+}
+
+
+#perfil .email{
+    
+    font-size: 1em;
+    letter-spacing: 1px;
+    color: rgb(37, 37, 37);
+    margin: 40px 0 0 375px;
+    
+}
+
+#imagens_feed {
+    width: 80%;
+    margin-top: 10%;
+    
+}
+
+.imagem01{
+    display: inline-block;
+    width: 30%;
+}
+
+.imagem02{
+    display: inline-block;
+    width: 30%;
+}
+
+.imagem_botao{
+    width: 5%;
+     margin: 80px 0 0 450px;
+}
+
+
+.imagemlivro{
+     width: 80%;
+    margin: 10%;
+}
+
+.imagemcasa{
+     width: 80%;
+    margin: 10%;
+}
